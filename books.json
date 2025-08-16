@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Godaan",
+    "author": "Premchand",
+    "isbn": "ISBN1001",
+    "is_borrowed": false
+  },
+  {
+    "title": "Nirmala",
+    "author": "Premchand",
+    "isbn": "ISBN1002",
+    "is_borrowed": false
+  },
+  {
+    "title": "Gaban",
+    "author": "Premchand",
+    "isbn": "ISBN1003",
+    "is_borrowed": false
+  },
+  {
+    "title": "Karmabhoomi",
+    "author": "Premchand",
+    "isbn": "ISBN1004",
+    "is_borrowed": false
+  },
+  {
+    "title": "Gitanjali",
+    "author": "Rabindranath Tagore",
+    "isbn": "ISBN1005",
+    "is_borrowed": false
+  },
+  {
+    "title": "The Home And The World",
+    "author": "Rabindranath Tagore",
+    "isbn": "ISBN1006",
+    "is_borrowed": false
+  },
+  {
+    "title": "Kabuliwala",
+    "author": "Rabindranath Tagore",
+    "isbn": "ISBN1007",
+    "is_borrowed": false
+  },
+  {
+    "title": "Chokher Bali",
+    "author": "Rabindranath Tagore",
+    "isbn": "ISBN1008",
+    "is_borrowed": false
+  },
+  {
+    "title": "Madhushala",
+    "author": "Harivansh Rai Bachchan",
+    "isbn": "ISBN1009",
+    "is_borrowed": false
+  },
+  {
+    "title": "Pinjar",
+    "author": "Amrita Pritam",
+    "isbn": "ISBN1010",
+    "is_borrowed": false
+  },
+  {
+    "title": "Rasidi Ticket",
+    "author": "Amrita Pritam",
+    "isbn": "ISBN1011",
+    "is_borrowed": false
+  },
+  {
+    "title": "Malgudi Days",
+    "author": "R. K. Narayan",
+    "isbn": "ISBN1012",
+    "is_borrowed": false
+  },
+  {
+    "title": "The Guide",
+    "author": "R. K. Narayan",
+    "isbn": "ISBN1013",
+    "is_borrowed": false
+  },
+  {
+    "title": "War",
+    "author": "Akshat Bajpai",
+    "isbn": "ISBN1014",
+    "is_borrowed": false
+  },
+  {
+    "title": "Buddies",
+    "author": "Anshul",
+    "isbn": "ISBN1015",
+    "is_borrowed": false
+  }
+]
